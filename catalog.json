@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "maps": [
+    {
+      "region": "iceland",
+      "country": "Iceland",
+      "variant": "base-img",
+      "revision": "2026-12-05",
+      "sha256": "a16d4993ab2d25e61a85cded568afcc063664f8239c631db3f3837d1a9eaf530"
+    },
+    {
+      "region": "iceland",
+      "country": "Iceland",
+      "variant": "dem-img",
+      "revision": "2026-12-05",
+      "sha256": "956f8a8d67e682d7e7a2f5140f35ae83371ff35c462b9a1bad62c5c68e53d9f6"
+    }
+  ]
+}
