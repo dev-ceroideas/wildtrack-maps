@@ -5,15 +5,15 @@
       "region": "iceland",
       "country": "Iceland",
       "variant": "base-img",
-      "revision": "2026-12-05",
-      "sha256": "a16d4993ab2d25e61a85cded568afcc063664f8239c631db3f3837d1a9eaf530"
+      "revision": "2026-12-16",
+      "sha256": "9e04f7f40283ebd0bbe62f73ffa2f8804f8512cc0440f44591560edbcaaf6cb0"
     },
     {
       "region": "iceland",
       "country": "Iceland",
       "variant": "dem-img",
-      "revision": "2026-12-05",
-      "sha256": "956f8a8d67e682d7e7a2f5140f35ae83371ff35c462b9a1bad62c5c68e53d9f6"
+      "revision": "2026-12-16",
+      "sha256": "ac0031438fcd1b300893b0bad10b1d7f9b75cdea57803a07fab0a88c178f453b"
     }
   ]
 }
