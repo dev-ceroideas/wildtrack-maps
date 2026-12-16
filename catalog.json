@@ -19,15 +19,15 @@
       "region": "brasov",
       "country": "Brașov",
       "variant": "base-img",
-      "revision": "2026-12-07",
-      "sha256": "c9e4b4c8a2ce3a548143dc9ba71daf97798100f48855c5d9afb574abfe207e9c"
+      "revision": "2026-12-16",
+      "sha256": "da08bfd1e6b827e97171ba142fcf6eea5e2104880bc6053ff79c6fd2342139a0"
     },
     {
       "region": "brasov",
       "country": "Brașov",
       "variant": "dem-img",
-      "revision": "2026-12-07",
-      "sha256": "84167cf9bf7745fb829d30a0c7fbafe9c1b7007b01e7e105aedd4d108dc7d5c6"
+      "revision": "2026-12-16",
+      "sha256": "19f67699bd7ab08508e97767fec3ec3dc1c7004b31d762a9ef7090f4a5022a2c"
     }
   ]
 }
